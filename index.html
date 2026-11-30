@@ -464,7 +464,10 @@ footer {
   .tarjetas {
   grid-template-columns: 1fr;
   gap: 15px;
-}
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+  }
 
 .tarjeta {
   min-height: 100px;
@@ -892,20 +895,6 @@ fotos.forEach(foto => {
 #proyectos .proyecto:nth-child(4) {
   grid-column: 1 / -1 !important;
     }
-    @media (max-width: 650px) {
-  #fortalezas {
-    width: 100%;
-    box-sizing: border-box;
-    margin-left: auto;
-    margin-right: auto;
-  }
-
-  #fortalezas .tarjetas {
-    width: 100%;
-    margin-left: auto;
-    margin-right: auto;
-    box-sizing: border-box;
-  }
     }
   </style>
 </body>
