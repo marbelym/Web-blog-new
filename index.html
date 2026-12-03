@@ -463,9 +463,11 @@ footer {
 
   #habilidades .tarjetas {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  min-width: 0;
+  justify-items: stretch;
   gap: 12px;
   width: 100%;
-max-width: 100%;
+  max-width: 100%;
   margin: 30px auto;
   justify-items: stretch;
   box-sizing: border-box;
@@ -474,7 +476,7 @@ max-width: 100%;
 .tarjeta {
   min-height: 100px;
   padding: 20px;
-}
+  }
 
 .tarjeta h3 {
   font-size: 21px;
