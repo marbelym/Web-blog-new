@@ -461,24 +461,20 @@ footer {
   }
 
   #habilidades .tarjetas {
+  display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  min-width: 0;
   gap: 12px;
   width: 100%;
   max-width: 100%;
-  margin: -30px auto;
-  align-items: center;
-  justify-content: center;
+  margin: 30px auto;
+  padding: 0;
+  justify-items: stretch;
   box-sizing: border-box;
-  }
+}
 
-.tarjeta {
-  min-height: 100px;
-  padding: 20px;
-  }
-
-.tarjeta h3 {
-  font-size: 21px;
+#habilidades .tarjeta {
+  min-width: 0;
+  box-sizing: border-box;
 }
   /* SECCIÓN MIS FORTALEZAS */
 
