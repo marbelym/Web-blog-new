@@ -459,22 +459,18 @@ footer {
     padding: 35px 20px;
   }
 
-  #habilidades .tarjetas {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 12px;
-  width: 100%;
-  max-width: 100%;
-  margin: 30px auto;
-  padding: 0;
-  justify-items: stretch;
-  box-sizing: border-box;
-}
+#habilidades .tarjetas {
+grid-template-columns: repeat(3, minmax(0, 1fr));
+min-width: 0;
+justify-items: stretch;
+gap: 12px;
+width: 100%;
+max-width: 100%;
+margin: 30px auto;
+justify-items: stretch;
+box-sizing: border-box;
+  }
 
-#habilidades .tarjeta {
-  min-width: 0;
-  box-sizing: border-box;
-}
   /* SECCIÓN MIS FORTALEZAS */
 
 #fortalezas {
@@ -500,7 +496,8 @@ background: white;
 font-size: 18px;
 line-height: 1.8;
 }
-
+  
+}
 #fortalezas .tarjetas {
 grid-template-columns: 1fr;
 width: 100%;
